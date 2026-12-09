@@ -10,7 +10,7 @@
 
 FROM --platform=$BUILDPLATFORM tonistiigi/xx:1.10.0 AS xx
 
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS builder
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS builder
 
 LABEL org.opencontainers.image.title="Oktomusic Custom FFmpeg"
 LABEL org.opencontainers.image.description="Custom build of FFmpeg for Oktomusic project"
