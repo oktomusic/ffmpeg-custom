@@ -5,7 +5,8 @@
     "editor.formatOnSaveMode": "file",
     "editor.detectIndentation": false,
     "files.associations": {
-        "**/.github/workflows/*.{yml,yaml}": "github-actions-workflow"
+        "**/.github/workflows/*.{yml,yaml}": "github-actions-workflow",
+        "**/.github/workflows/actions.lock": "yaml",
     },
     "[dockerfile]": {
         "editor.quickSuggestions": {
